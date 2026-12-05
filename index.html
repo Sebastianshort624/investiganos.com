@@ -14,14 +14,70 @@
   .btn:active { background: #F1F6F9; }
   .btn .lk-main { display: block; font-family: "Arial Black", "Archivo Black", Arial, sans-serif; font-weight: 900; font-size: clamp(38px, 9.5vw, 80px); letter-spacing: -.5px; color: #0D547A; text-transform: uppercase; }
   footer { color: #8a8f98; font-size: 13px; margin-top: 34px; }
+  .inv { text-align: left; background: #fff; border: 1px solid #E3E7EC; border-radius: 18px; box-shadow: 0 4px 18px rgba(27,42,65,.08); padding: 28px 24px 10px; margin-top: 44px; }
+  .inv h2 { color: #0D547A; font-size: 24px; font-weight: 800; margin-bottom: 12px; }
+  .inv p { font-size: 15.5px; line-height: 1.55; margin-bottom: 14px; }
+  .inv h3 { color: #0D547A; font-size: 13px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase; border-bottom: 2px solid #C9A227; padding-bottom: 6px; margin: 24px 0 6px; }
+  .inv a.row { display: block; text-decoration: none; color: #1B2A41; padding: 11px 2px; border-bottom: 1px solid #EEF1F4; }
+  .inv a.row:active { background: #F1F6F9; }
+  .inv .t { display: block; font-size: 16px; font-weight: 700; color: #0D547A; }
+  .inv .s { display: block; font-size: 13.5px; color: #5B6B7F; margin-top: 2px; }
+  @media (min-width: 1100px) {
+    .wrap { max-width: 1180px; }
+    .cols { display: flex; gap: 28px; align-items: flex-start; }
+    .main-col { flex: 1 1 auto; min-width: 0; }
+    .inv { flex: 0 0 400px; margin-top: 0; position: sticky; top: 28px; }
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="brand">Linx Legal</div>
   <div class="gold-rule"></div>
-  <a class="btn" href="testimonials/"><span class="lk-main">Testimonials</span></a>
-  <a class="btn" href="tv/"><span class="lk-main">Linx Legal TV</span></a>
+  <div class="cols">
+    <div class="main-col">
+      <a class="btn" href="testimonials/"><span class="lk-main">Testimonials</span></a>
+      <a class="btn" href="tv/"><span class="lk-main">Linx Legal TV</span></a>
+    </div>
+    <aside class="inv">
+      <h2>Investíganos</h2>
+      <p>Preguntó por las quejas en el BBB. Mire el panorama completo antes de decidir.</p>
+      <p>El BBB es un servicio de mediación, no un sitio de reseñas. Ahí es donde los desacuerdos van a resolverse, y los nuestros se resuelven. El BBB lo muestra en la misma página.</p>
+      <p>Después mire los sitios de reseñas de verdad:</p>
+
+      <h3>Reseñas</h3>
+      <a class="row" href="https://linxlegal.com/about-us/"><span class="t">Conozca al equipo detrás de Linx Legal</span><span class="s">Nuestra página About Us</span></a>
+      <a class="row" href="https://www.bbb.org/us/nc/charlotte/profile/timeshare-cancellation/linx-legal-inc-0473-576031/customer-reviews"><span class="t">Calificación A+ y acreditados por el BBB</span><span class="s">Acreditados desde 2017, reseñas de clientes 4.92 de 5</span></a>
+      <a class="row" href="https://www.bbb.org/us/sc/myrtle-beach/profile/timeshare-cancellation/linx-legal-inc-0593-90055434"><span class="t">También estamos en el BBB de Myrtle Beach</span><span class="s">El perfil de nuestra segunda oficina</span></a>
+      <a class="row" href="https://bestcompany.com/timeshare-cancellation/linx-legal-inc"><span class="t">#1 en cancelación de tiempos compartidos</span><span class="s">Best Company</span></a>
+      <a class="row" href="https://timesharefeecalculator.com/linx-legal-review/"><span class="t">La trayectoria más larga de la industria</span><span class="s">Reseña de Timeshare Fee Calculator</span></a>
+      <a class="row" href="https://tradersunion.com/reviews/linxlegal-com/"><span class="t">Reseñados de forma independiente</span><span class="s">Reseña de Traders Union sobre Linx Legal</span></a>
+      <a class="row" href="https://www.yelp.com/biz/linx-legal-charlotte-8"><span class="t">Clientes reales, reseñas reales: Charlotte</span><span class="s">Yelp</span></a>
+      <a class="row" href="https://www.yelp.com/biz/linx-legal-myrtle-beach-5"><span class="t">Clientes reales, reseñas reales: Myrtle Beach</span><span class="s">Yelp</span></a>
+      <a class="row" href="https://www.google.com/search?q=Linx+Legal+Charlotte+reviews"><span class="t">4.8 estrellas en Google</span><span class="s">Reseñas de Google</span></a>
+      <a class="row" href="https://www.trustpilot.com/review/linxlegal.com"><span class="t">4.9 estrellas en Trustpilot</span><span class="s">270 reseñas</span></a>
+      <a class="row" href="https://reviews.birdeye.com/linx-legal-inc-168055630252339"><span class="t">4.8 estrellas en 1,287 reseñas</span><span class="s">Birdeye</span></a>
+      <a class="row" href="https://www.quora.com/Is-Linx-Legal-a-reliable-Timeshare-Company"><span class="t">¿Es confiable Linx Legal?</span><span class="s">La pregunta en Quora, respondida</span></a>
+      <a class="row" href="https://linx-legal-myrtle-beach-timeshare-cancellation-specialists.wheree.com/"><span class="t">Especialistas en cancelación de tiempos compartidos en Myrtle Beach</span><span class="s">Wheree</span></a>
+
+      <h3>Empleo</h3>
+      <a class="row" href="https://www.glassdoor.com/Overview/Working-at-Linx-Legal-EI_IE1763585.11,21.htm"><span class="t">Hasta nuestros empleados nos califican</span><span class="s">Glassdoor</span></a>
+      <a class="row" href="https://www.indeed.com/cmp/Linx-Legal-Inc./reviews"><span class="t">Reseñas de empleados en Indeed</span><span class="s">Indeed</span></a>
+      <a class="row" href="https://www.ziprecruiter.com/e/Linx-Legal-Services-What-are-the-key-skills-and-qualifications-needed-to-thrive-as-a-Legal-Services-Professional-at-Linx-Legal-Services-and-why-are-they-important"><span class="t">Construya su carrera en Linx Legal</span><span class="s">ZipRecruiter</span></a>
+
+      <h3>Redes Sociales</h3>
+      <a class="row" href="https://www.facebook.com/linxlegalinc/"><span class="t">Historias de clientes en Facebook</span><span class="s">Testimonios en nuestra página</span></a>
+      <a class="row" href="https://www.instagram.com/linx_legal/"><span class="t">Síganos en Instagram</span><span class="s">@linx_legal</span></a>
+      <a class="row" href="https://x.com/legal_linx"><span class="t">Síganos en X</span><span class="s">@legal_linx</span></a>
+
+      <h3>Videos</h3>
+      <a class="row" href="https://www.youtube.com/@linxlegal8456"><span class="t">Mírenos en YouTube</span><span class="s">Nuestro canal</span></a>
+      <a class="row" href="tv/"><span class="t">Vea Linx Legal TV</span><span class="s">Videos en español</span></a>
+
+      <p style="margin-top:20px;">Una compañía con nuestro volumen va a tener algunos desacuerdos. Lo que importa es cómo terminan, y los nuestros terminan resueltos.</p>
+      <p>Tómese su tiempo y díganos qué piensa.</p>
+    </aside>
+  </div>
   <footer>Linx Legal, Inc. — Cancelación de Tiempos Compartidos</footer>
 </div>
 </body>
