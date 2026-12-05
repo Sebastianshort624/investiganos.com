@@ -10,11 +10,11 @@
   .wrap { max-width: 720px; margin: 0 auto; text-align: center; }
   .brand { color: #0D547A; font-weight: 800; letter-spacing: 3px; font-size: 15px; text-transform: uppercase; }
   .gold-rule { width: 56px; height: 4px; background: #C9A227; border-radius: 2px; margin: 14px auto 40px; }
-  .btn { display: block; background: #fff; border: 3px solid #0D547A; border-radius: 18px; padding: 42px 14px 34px; text-decoration: none; box-shadow: 0 4px 18px rgba(27,42,65,.10); margin: 0 auto 26px; line-height: .95; }
+  .btn { display: block; background: #fff; border: 3px solid #0D547A; border-radius: 18px; padding: 16px 14px 14px; text-decoration: none; box-shadow: 0 4px 18px rgba(27,42,65,.10); margin: 0 auto 26px; line-height: .95; }
   .btn:active { background: #F1F6F9; }
-  .btn .lk-main { display: block; font-family: "Arial Black", "Archivo Black", Arial, sans-serif; font-weight: 900; font-size: clamp(38px, 9.5vw, 80px); letter-spacing: -.5px; color: #0D547A; text-transform: uppercase; }
+  .btn .lk-main { display: block; font-family: "Arial Black", "Archivo Black", Arial, sans-serif; font-weight: 900; font-size: clamp(11px, 2.4vw, 20px); letter-spacing: -.5px; color: #0D547A; text-transform: uppercase; }
   footer { color: #8a8f98; font-size: 13px; margin-top: 34px; }
-  .inv { text-align: left; background: #fff; border: 1px solid #E3E7EC; border-radius: 18px; box-shadow: 0 4px 18px rgba(27,42,65,.08); padding: 28px 24px 10px; margin-top: 44px; }
+  .inv { text-align: left; background: #fff; border: 1px solid #E3E7EC; border-radius: 18px; box-shadow: 0 4px 18px rgba(27,42,65,.08); padding: 28px 24px 10px; margin-top: 18px; }
   .inv h2 { color: #0D547A; font-size: 24px; font-weight: 800; margin-bottom: 12px; }
   .inv p { font-size: 15.5px; line-height: 1.55; margin-bottom: 14px; }
   .inv h3 { color: #0D547A; font-size: 13px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase; border-bottom: 2px solid #C9A227; padding-bottom: 6px; margin: 24px 0 6px; }
@@ -22,24 +22,15 @@
   .inv a.row:active { background: #F1F6F9; }
   .inv .t { display: block; font-size: 16px; font-weight: 700; color: #0D547A; }
   .inv .s { display: block; font-size: 13.5px; color: #5B6B7F; margin-top: 2px; }
-  @media (min-width: 1100px) {
-    .wrap { max-width: 1180px; }
-    .cols { display: flex; gap: 28px; align-items: flex-start; }
-    .main-col { flex: 1 1 auto; min-width: 0; }
-    .inv { flex: 0 0 400px; margin-top: 0; position: sticky; top: 28px; }
-  }
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="brand">Linx Legal</div>
   <div class="gold-rule"></div>
-  <div class="cols">
-    <div class="main-col">
-      <a class="btn" href="testimonials/"><span class="lk-main">Testimonials</span></a>
-      <a class="btn" href="tv/"><span class="lk-main">Linx Legal TV</span></a>
-    </div>
-    <aside class="inv">
+  <a class="btn" href="testimonials/"><span class="lk-main">Testimonials</span></a>
+  <a class="btn" href="tv/"><span class="lk-main">Linx Legal TV</span></a>
+  <aside class="inv">
       <h2>Investíganos</h2>
       <p>Preguntó por las quejas en el BBB. Mire el panorama completo antes de decidir.</p>
       <p>El BBB es un servicio de mediación, no un sitio de reseñas. Ahí es donde los desacuerdos van a resolverse, y los nuestros se resuelven. El BBB lo muestra en la misma página.</p>
@@ -76,8 +67,7 @@
 
       <p style="margin-top:20px;">Una compañía con nuestro volumen va a tener algunos desacuerdos. Lo que importa es cómo terminan, y los nuestros terminan resueltos.</p>
       <p>Tómese su tiempo y díganos qué piensa.</p>
-    </aside>
-  </div>
+  </aside>
   <footer>Linx Legal, Inc. — Cancelación de Tiempos Compartidos</footer>
 </div>
 </body>
